@@ -44,7 +44,7 @@
 		"lucide-react": "^1.70.0",
 		"meli.js": "1.0.10-alpha",
 		"next": "16.4.5",
-		"papaparse": "^5.7.0",
+		"papaparse": "^5.7.1",
 		"postcss": "^8.5.32",
 		"postgres": "^4.0.0",
 		"react": "19.3.1",
