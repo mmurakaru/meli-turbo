@@ -35,8 +35,8 @@ importers:
   apps/web:
     dependencies:
       '@googleapis/sheets':
-        specifier: ^18.1.2
-        version: 18.1.2
+        specifier: ^18.1.3
+        version: 18.1.3
       '@next/env':
         specifier: ^16.4.5
         version: 16.4.5
@@ -1137,8 +1137,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@googleapis/sheets@18.1.2':
-    resolution: {integrity: sha512-Roabm5YjcNKT8GXfIoIC1ne3bdIwu7vuWQUP3zwno9mkPnKlJ20bhk/Kf0RNYxvbQcNgjW9bnJ7l1uVmcVRk2Q==}
+  '@googleapis/sheets@18.1.3':
+    resolution: {integrity: sha512-UKjzBEzTFHe6ysPSL8mVMApbG5k8kXHZ/yWf7XR3qWb+GZGtsWAtDnCh4XVbLLWwUJfeU/9BcKkslpTQw10y3w==}
     engines: {node: '>=22.0.0'}
 
   '@img/colour@1.1.0':
@@ -5560,7 +5560,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@googleapis/sheets@18.1.2':
+  '@googleapis/sheets@18.1.3':
     dependencies:
       googleapis-common: 9.3.1
     transitivePeerDependencies:
