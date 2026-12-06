@@ -1,7 +1,7 @@
 import * as NodeSdk from '@effect/opentelemetry/NodeSdk'
 import { PrometheusExporter } from '@opentelemetry/exporter-prometheus'
 import { OTLPTraceExporter } from '@opentelemetry/exporter-trace-otlp-http'
-import { BatchSpanProcessor } from '@opentelemetry/sdk-trace-base'
+import { BatchSpanProcessor } from '@opentelemetry/sdk-trace'
 import { Effect, Layer, Metric } from 'effect'
 import { AppConfig } from './config.ts'
 
@@ -19,7 +19,11 @@ export const ObservabilityLive = Layer.unwrap(
       resource: { serviceName, serviceVersion: config.app.appVersion },
       metricReader: new PrometheusExporter({ port: prometheusPort, host: '0.0.0.0' }),
       ...(tracingEnabled
-        ? { spanProcessor: new BatchSpanProcessor(new OTLPTraceExporter({ url: exporterUrl })) }
+        ? {
+            spanProcessor: new BatchSpanProcessor({
+              exporter: new OTLPTraceExporter({ url: exporterUrl }),
+            }),
+          }
         : {}),
     }))
     return Layer.merge(sdk, Metric.enableRuntimeMetricsLayer)
