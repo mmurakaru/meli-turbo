@@ -54,7 +54,7 @@
     "fastify-type-provider-zod": "^7.0.0",
     "ioredis": "^6.0.0",
     "pg": "8.23.1",
-    "posthog-node": "5.63.1",
+    "posthog-node": "6.6.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
