@@ -33,7 +33,7 @@
     "@effect/opentelemetry": "4.2.0",
     "@effect/sql-pg": "4.2.0",
     "@fastify/cors": "^11.4.1",
-    "@fastify/helmet": "^13.2.0",
+    "@fastify/helmet": "^13.2.1",
     "@fastify/jwt": "^10.2.9",
     "@fastify/swagger": "^9.9.5",
     "@opentelemetry/api": "1.10.0",
