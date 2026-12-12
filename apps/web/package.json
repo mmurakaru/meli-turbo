@@ -43,7 +43,7 @@
 		"jose": "^6.2.14",
 		"lucide-react": "^1.83.0",
 		"meli.js": "1.0.10-alpha",
-		"next": "16.4.6",
+		"next": "16.5.0",
 		"papaparse": "^5.7.1",
 		"postcss": "^8.5.34",
 		"postgres": "^4.0.0",
