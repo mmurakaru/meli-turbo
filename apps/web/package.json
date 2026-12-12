@@ -40,7 +40,7 @@
 		"drizzle-orm": "^0.45.4",
 		"fast-jwt": "^6.3.6",
 		"google-one-tap": "^1.0.6",
-		"jose": "^6.2.14",
+		"jose": "^6.2.19",
 		"lucide-react": "^1.83.0",
 		"meli.js": "1.0.10-alpha",
 		"next": "16.4.6",
